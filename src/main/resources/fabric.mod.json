@@ -22,7 +22,7 @@
 			"net.tree.scribesandscribbles.ScribesAndScribblesDataGenerator"
 		],
 		"client": [
-			"net.tree.scribesandscribbles.ScribesandScribblesClient"
+			"net.tree.scribesandscribbles.ScribesAndScribblesClient"
 		]
 	},
 	"mixins": [

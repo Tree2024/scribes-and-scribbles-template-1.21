@@ -2,6 +2,8 @@ package net.tree.scribesandscribbles;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.tree.scribesandscribbles.Item.ModItems;
+import net.tree.scribesandscribbles.block.ModBlocks;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -19,6 +21,7 @@ public class ScribesAndScribbles implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		LOGGER.info("Hello Fabric world!");
+		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 }
