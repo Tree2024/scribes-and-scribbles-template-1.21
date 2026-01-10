@@ -1,5 +1,7 @@
 {
   "item.scribesandscribbles.gunkonite": "Gunkonite",
 
-  "block.scribesandscribbles.gunkonite_block": "Block of Gunkonite"
+  "block.scribesandscribbles.gunkonite_block": "Block of Gunkonite",
+
+  "itemgroup.scribesandscribbles.gunkonite_items": "Gunkonite Items"
 }
